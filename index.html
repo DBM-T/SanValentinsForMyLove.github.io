@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Camila ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <div id="step-1" class="step active">
+            <div class="taylor-container">
+                <img src="https://www.pngall.com/wp-content/uploads/2016/06/Taylor-Swift-Free-Download-PNG.png" 
+                     alt="Taylor Swift Intro" class="taylor-img fade-in">
+                
+                <div class="dialog-box">
+                    <p id="dialog-text">Hola Camila, tu novio tiene algo muy importante que decirte.</p>
+                    <div class="arrow-down"></div>
+                </div>
+
+                <button id="next-btn-1" class="action-btn" onclick="nextDialog()">OPD ES Taylor Swift!!!! 😱</button>
+                <button id="next-btn-2" class="action-btn hidden" onclick="showLetter()">¿Qué quiere decirmeeeee!!!?!??!</button>
+            </div>
+        </div>
+
+        <div id="step-2" class="step hidden">
+            <div class="envelope-wrapper" onclick="openEnvelope()">
+                <div class="envelope">
+                    <div class="front flap"></div>
+                    <div class="front pocket"></div>
+                    <div class="letter">
+                        <div class="text">
+                            <strong>Mi amor...</strong><br>
+                            ¿Quieres ser mi San Valentín? 🌹
+                        </div>
+                    </div>
+                    <div class="heart-seal">❤️</div>
+                </div>
+                <p class="click-hint">Tap para abrir 👆</p>
+            </div>
+            
+            <div id="response-buttons" class="hidden">
+                <button class="yes-btn" onclick="celebrate()">SIIIIIIIIII 😍</button>
+                <button id="no-btn" class="no-btn">NO, te odio. 😒</button>
+            </div>
+        </div>
+
+        <div id="step-3" class="step hidden">
+            <h1>¡SABÍA QUE DIRÍAS QUE SÍ! 💖</h1>
+            <img src="https://media1.tenor.com/m/tMa0AI-6zsAAAAAd/teffy-taylor-swift.gif" 
+                 alt="Taylor Swift Celebrando" class="taylor-celebrate">
+            <p>Te amo mi vida ✨</p>
+            <div class="balloons-container"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
